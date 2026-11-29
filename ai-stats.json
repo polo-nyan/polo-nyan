@@ -1,26 +1,26 @@
 {
-  "generatedAt": "2026-11-28",
+  "generatedAt": "2026-11-29",
   "window": {
-    "since": "2025-11-28",
-    "until": "2026-11-28",
+    "since": "2025-11-29",
+    "until": "2026-11-29",
     "days": 365
   },
-  "reposScanned": 152,
-  "reposWithCommits": 151,
+  "reposScanned": 154,
+  "reposWithCommits": 153,
   "totals": {
-    "commits": 8743,
-    "ai": 5992,
-    "share": 68.5,
-    "additions": 5595550,
-    "deletions": 800953
+    "commits": 8774,
+    "ai": 6022,
+    "share": 68.6,
+    "additions": 5600736,
+    "deletions": 798950
   },
   "monthly": [
     {
       "period": "2025-11",
-      "commits": 3,
+      "commits": 1,
       "ai": 0,
-      "additions": 4500,
-      "deletions": 2141,
+      "additions": 155,
+      "deletions": 30,
       "aiAdditions": 0,
       "aiDeletions": 0,
       "share": 0
@@ -137,22 +137,22 @@
     },
     {
       "period": "2026-11",
-      "commits": 1497,
-      "ai": 1325,
-      "additions": 519904,
-      "deletions": 59736,
-      "aiAdditions": 299277,
-      "aiDeletions": 28881,
-      "share": 88.5
+      "commits": 1530,
+      "ai": 1355,
+      "additions": 529435,
+      "deletions": 59844,
+      "aiAdditions": 304945,
+      "aiDeletions": 28989,
+      "share": 88.6
     }
   ],
   "weekly": [
     {
       "period": "2025-W48",
-      "commits": 3,
+      "commits": 1,
       "ai": 0,
-      "additions": 4500,
-      "deletions": 2141,
+      "additions": 155,
+      "deletions": 30,
       "aiAdditions": 0,
       "aiDeletions": 0,
       "share": 0
@@ -639,13 +639,13 @@
     },
     {
       "period": "2026-W48",
-      "commits": 78,
-      "ai": 78,
-      "additions": 13376,
-      "deletions": 880,
-      "aiAdditions": 13376,
-      "aiDeletions": 880,
-      "share": 100
+      "commits": 111,
+      "ai": 108,
+      "additions": 22907,
+      "deletions": 988,
+      "aiAdditions": 19044,
+      "aiDeletions": 988,
+      "share": 97.3
     }
   ],
   "repos": {
@@ -704,11 +704,11 @@
         "name": "catboy-registry",
         "owner": "smol-kitten",
         "url": "https://github.com/smol-kitten/catboy-registry",
-        "commits": 27,
-        "ai": 15,
-        "share": 55.6,
-        "additions": 29209,
-        "deletions": 622
+        "commits": 28,
+        "ai": 16,
+        "share": 57.1,
+        "additions": 29424,
+        "deletions": 625
       },
       {
         "name": "polo-nyan",
@@ -742,51 +742,51 @@
       }
     ],
     "private": {
-      "repos": 142,
-      "commits": 8239,
-      "ai": 5636,
-      "additions": 5377421,
-      "deletions": 785971,
-      "share": 68.4
+      "repos": 144,
+      "commits": 8269,
+      "ai": 5665,
+      "additions": 5382392,
+      "deletions": 783965,
+      "share": 68.5
     }
   },
   "prs": {
-    "sampled": 2885,
+    "sampled": 2898,
     "perRepoCap": 40,
     "truncatedCommitLists": 0,
     "ai": {
-      "count": 2107,
+      "count": 2121,
       "medianMergeHours": 0.1,
-      "meanMergeHours": 14.4,
+      "meanMergeHours": 14.3,
       "medianCommits": 1,
-      "ciChecked": 1379,
-      "ciPassed": 1141,
-      "ciPassRate": 82.7,
-      "medianLinesChanged": 71
+      "ciChecked": 1388,
+      "ciPassed": 1175,
+      "ciPassRate": 84.7,
+      "medianLinesChanged": 70
     },
     "human": {
-      "count": 778,
+      "count": 777,
       "medianMergeHours": 0,
-      "meanMergeHours": 50.1,
+      "meanMergeHours": 48,
       "medianCommits": 1,
       "ciChecked": 680,
-      "ciPassed": 249,
-      "ciPassRate": 36.6,
+      "ciPassed": 298,
+      "ciPassRate": 43.8,
       "medianLinesChanged": 18
     }
   },
   "lines": {
     "ai": {
-      "commits": 5992,
-      "additions": 2870623,
-      "deletions": 317661,
-      "perCommit": 532
+      "commits": 6022,
+      "additions": 2876291,
+      "deletions": 317769,
+      "perCommit": 530
     },
     "human": {
-      "commits": 2751,
-      "additions": 2724927,
-      "deletions": 483292,
-      "perCommit": 1166
+      "commits": 2752,
+      "additions": 2724445,
+      "deletions": 481181,
+      "perCommit": 1165
     }
   }
 }
