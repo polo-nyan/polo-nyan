@@ -28,7 +28,7 @@ Hi, I'm Marc (`polo-nyan`), a self-taught hobby developer from Germany. I build 
 
 | Repository | Description | Language | Last push |
 |:--|:--|:--|:--|
-| [catboy-registry](https://github.com/smol-kitten/catboy-registry) | Source of truth for the catboy.systems / m-schneider.cc IANA enterprise arc: OID regist… | Go Template | 2026‑11‑29 |
+| [catboy-registry](https://github.com/smol-kitten/catboy-registry) | Source of truth for the catboy.systems / m-schneider.cc IANA enterprise arc: OID regist… | Go Template | 2026‑11‑30 |
 | [pawkit-docgen](https://github.com/smol-kitten/pawkit-docgen) | Deterministic code-index + wiki generators for the pawkit agent toolkit (public CI mirr… | Python | 2026‑11‑26 |
 | [netpaw](https://github.com/smol-kitten/netpaw) | Static-IP profiles for Windows network admins — tray tool with hotkeys, multi-subnet se… | C# | 2026‑11‑23 |
 | [web-core](https://github.com/smol-kitten/web-core) | Base images for php8.4 nginx/apache2 | HTML | 2026‑11‑19 |
@@ -41,7 +41,7 @@ Hi, I'm Marc (`polo-nyan`), a self-taught hobby developer from Germany. I build 
 
 | Repositories | Contributions <sub>12 mo</sub> | Active days <sub>12 mo</sub> | PRs merged | CI success |
 |:--:|:--:|:--:|:--:|:--:|
-| **156** <sub>13 public · 143 private</sub> | **15,604** | **241** | **6,130** <sub>of 6,363 · 96.3%</sub> | **93.5%** <sub>of 449 runs</sub> |
+| **156** <sub>13 public · 143 private</sub> | **15,635** | **242** | **6,147** <sub>of 6,377 · 96.4%</sub> | **92.9%** <sub>of 450 runs</sub> |
 
 **Languages** <sub>by bytes across all repos, incl. private</sub>
 
@@ -58,14 +58,14 @@ Hi, I'm Marc (`polo-nyan`), a self-taught hobby developer from Germany. I build 
 | Language | Share | Repos |
 |:--|--:|--:|
 | PHP | 18.9% | 39 |
-| Python | 17.8% | 64 |
+| Python | 17.8% | 65 |
 | C# | 15.6% | 39 |
 | HTML | 14.0% | 55 |
-| TypeScript | 9.2% | 17 |
-| JavaScript | 6.9% | 55 |
+| TypeScript | 9.1% | 17 |
+| JavaScript | 7.0% | 55 |
 | Go | 3.8% | 6 |
 | Java | 3.1% | 2 |
-| Shell | 2.7% | 84 |
+| Shell | 2.7% | 85 |
 | CSS | 1.9% | 51 |
 
 </details>
@@ -75,15 +75,15 @@ Hi, I'm Marc (`polo-nyan`), a self-taught hobby developer from Germany. I build 
 
 | Contributions <sub>past 12 months, incl. private</sub> | |
 |:--|--:|
-| Last 30 / 90 days | **2,774** / **8,243** |
-| Current streak | **62 days** |
-| Longest streak | **62 days** |
+| Last 30 / 90 days | **2,712** / **8,247** |
+| Current streak | **63 days** |
+| Longest streak | **63 days** |
 | Busiest day | **453** <sub>2026-09-23</sub> |
 
-**Commit clock** <sub>UTC, 4054 sampled commits · busiest: Wed around 11:00</sub>
+**Commit clock** <sub>UTC, 4461 sampled commits · busiest: Wed around 11:00</sub>
 
 ```
-00h ▄▃▂▂▃▅▅▆▇▆██▆▅▆▆▅▄▄▄▅▅▄▄ 23h
+00h ▃▃▂▂▃▅▅▅▆▆▇█▆▅▆▆▅▄▄▄▅▅▄▄ 23h
 ```
 
 **Repositories created per year**
@@ -100,7 +100,7 @@ Hi, I'm Marc (`polo-nyan`), a self-taught hobby developer from Germany. I build 
 
 </details>
 
-<sub>AI pair-programming: **67.6%** of recent commits carry an AI co-author trailer. Full analysis in [AI-STATS.md](AI-STATS.md).</sub>
+<sub>AI pair-programming: **66.6%** of recent commits carry an AI co-author trailer. Full analysis in [AI-STATS.md](AI-STATS.md).</sub>
 
 ## 🧰 Toolbox
 
@@ -124,4 +124,4 @@ Hi, I'm Marc (`polo-nyan`), a self-taught hobby developer from Germany. I build 
 
 <sub>Rebuilt every morning by a self-hosted runner, usually before I have had coffee. Private project names are never shown here, only counts. If the stats look stale the pipeline is down and development continues on a private Gitea mirror.</sub>
 
-<sub>Last updated 2026-11-30.</sub>
+<sub>Last updated 2026-12-01.</sub>
