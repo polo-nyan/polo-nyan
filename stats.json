@@ -12,11 +12,11 @@
   "totalForks": 0,
   "totalWatchers": 0,
   "totalOpenIssues": 142,
-  "totalSizeMB": "1804.7",
+  "totalSizeMB": "1808.5",
   "languages": [
     {
       "name": "PHP",
-      "bytes": 18871568,
+      "bytes": 18906174,
       "percentage": "18.9",
       "repos": 39,
       "color": "#4F5D95"
@@ -37,7 +37,7 @@
     },
     {
       "name": "HTML",
-      "bytes": 13912994,
+      "bytes": 13908763,
       "percentage": "13.9",
       "repos": 55,
       "color": "#e34c26"
@@ -51,7 +51,7 @@
     },
     {
       "name": "JavaScript",
-      "bytes": 6927078,
+      "bytes": 6925629,
       "percentage": "6.9",
       "repos": 55,
       "color": "#f1e05a"
@@ -72,14 +72,14 @@
     },
     {
       "name": "Shell",
-      "bytes": 2697332,
+      "bytes": 2698177,
       "percentage": "2.7",
       "repos": 85,
       "color": "#89e051"
     },
     {
       "name": "CSS",
-      "bytes": 1874109,
+      "bytes": 1869654,
       "percentage": "1.9",
       "repos": 51,
       "color": "#563d7c"
@@ -89,13 +89,13 @@
   "totalCommits": 1721,
   "avgCommitsPerRepo": "57.4",
   "medianCommits": 28,
-  "recentCommits": 39,
+  "recentCommits": 40,
   "avgRepoAge": "0.7",
   "estimatedTotalFiles": 27768,
   "avgFilesPerRepo": 178,
-  "estimatedTotalLines": 19876896,
-  "avgLinesPerRepo": 127416,
-  "avgLinesPerFile": 717,
+  "estimatedTotalLines": 19911060,
+  "avgLinesPerRepo": 127635,
+  "avgLinesPerFile": 718,
   "archivedRepos": 8,
   "activeRepos": 148,
   "forkedRepos": 3,
@@ -155,19 +155,9 @@
   ],
   "recentlyUpdated": [
     {
-      "name": "common-ressources",
-      "url": "https://github.com/smol-kitten/common-ressources",
-      "pushedAt": "2026-12-03",
-      "description": "Ressources i might or might not need more often",
-      "language": "Lua",
-      "fork": false,
-      "archived": false,
-      "private": false
-    },
-    {
       "name": "catboy-registry",
       "url": "https://github.com/smol-kitten/catboy-registry",
-      "pushedAt": "2026-12-03",
+      "pushedAt": "2026-12-04",
       "description": "Source of truth for the catboy.systems / m-schneider.cc IANA enterprise arc: OID registry, protocol specs (X.509, CMS, SNMP, DHCP, syslog, DNS-SD, media types) and generated constants",
       "language": "Go Template",
       "fork": false,
@@ -177,9 +167,19 @@
     {
       "name": "polo-nyan",
       "url": "https://github.com/polo-nyan/polo-nyan",
-      "pushedAt": "2026-12-01",
+      "pushedAt": "2026-12-03",
       "description": "Config files for my GitHub profile.",
       "language": "Shell",
+      "fork": false,
+      "archived": false,
+      "private": false
+    },
+    {
+      "name": "common-ressources",
+      "url": "https://github.com/smol-kitten/common-ressources",
+      "pushedAt": "2026-12-03",
+      "description": "Ressources i might or might not need more often",
+      "language": "Lua",
       "fork": false,
       "archived": false,
       "private": false
@@ -277,11 +277,11 @@
   ],
   "activity": {
     "window": "past 12 months",
-    "totalContributions": 15700,
+    "totalContributions": 15709,
     "currentStreakDays": 65,
     "longestStreakDays": 65,
-    "last30d": 2509,
-    "last90d": 8303,
+    "last30d": 2416,
+    "last90d": 8282,
     "activeDays": 244,
     "busiestDay": {
       "date": "2026-09-23",
@@ -289,63 +289,63 @@
     }
   },
   "prsAllTime": {
-    "opened": 6410,
-    "merged": 6179,
+    "opened": 6416,
+    "merged": 6182,
     "mergeRate": "96.4"
   },
   "commitPatterns": {
     "byHour": [
-      122,
-      106,
-      50,
-      28,
-      110,
-      195,
+      115,
+      89,
+      37,
+      24,
+      82,
       175,
+      162,
+      169,
+      216,
       212,
-      248,
-      238,
-      315,
-      322,
-      240,
+      284,
+      301,
+      214,
       181,
-      206,
-      243,
-      164,
-      130,
-      126,
-      149,
-      160,
-      189,
-      144,
-      146
+      188,
+      226,
+      141,
+      111,
+      108,
+      128,
+      169,
+      179,
+      124,
+      128
     ],
     "byWeekday": [
-      508,
-      689,
-      717,
-      939,
-      499,
-      428,
-      419
+      462,
+      599,
+      615,
+      871,
+      451,
+      385,
+      380
     ],
     "topHour": 11,
     "topWeekday": "Wed",
-    "sampleSize": 4199
+    "sampleSize": 3763
   },
   "ci": {
     "reposScanned": 30,
     "reposWithWorkflows": 30,
     "workflowsPct": "100",
-    "runsSampled": 449,
-    "successRate": "97.6"
+    "runsSampled": 448,
+    "successRate": "96.7"
   },
   "ai": {
     "enabled": true,
-    "totalAICommits": 2819,
-    "totalCoauthorMentions": 4827,
-    "scannedCommits": 4199,
-    "assistRate": "67.1",
+    "totalAICommits": 2523,
+    "totalCoauthorMentions": 4325,
+    "scannedCommits": 3763,
+    "assistRate": "67.0",
     "topFamily": "Opus",
     "topModel": "Opus 4.8",
     "familyOrder": [
@@ -358,19 +358,19 @@
     "families": [
       {
         "family": "Opus",
-        "count": 2086
+        "count": 1816
       },
       {
         "family": "Claude",
-        "count": 509
+        "count": 473
       },
       {
         "family": "Sonnet",
-        "count": 122
+        "count": 121
       },
       {
         "family": "Fable",
-        "count": 101
+        "count": 112
       },
       {
         "family": "Other AI",
@@ -380,15 +380,15 @@
     "topModels": [
       {
         "model": "Opus 4.8",
-        "count": 1240
+        "count": 1192
       },
       {
         "model": "Opus 5.5",
-        "count": 790
+        "count": 567
       },
       {
         "model": "Claude (unspecified)",
-        "count": 509
+        "count": 473
       },
       {
         "model": "Sonnet 5.5",
@@ -400,11 +400,11 @@
       },
       {
         "model": "Opus 5",
-        "count": 56
+        "count": 57
       },
       {
         "model": "Fable 5",
-        "count": 18
+        "count": 29
       },
       {
         "model": "Fable 5.2",
@@ -412,7 +412,7 @@
       },
       {
         "model": "Sonnet 4.6",
-        "count": 11
+        "count": 10
       },
       {
         "model": "Sonnet 5",
@@ -445,67 +445,68 @@
       },
       {
         "month": "2026-06",
-        "total": 258,
+        "total": 256,
         "families": {
           "Claude": 67,
-          "Opus": 186,
-          "Sonnet": 5
+          "Opus": 185,
+          "Sonnet": 4
         }
       },
       {
         "month": "2026-07",
-        "total": 813,
+        "total": 773,
         "families": {
-          "Opus": 793,
-          "Claude": 2,
-          "Fable": 18
+          "Opus": 742,
+          "Fable": 29,
+          "Claude": 2
         }
       },
       {
         "month": "2026-08",
-        "total": 316,
+        "total": 321,
         "families": {
-          "Opus": 213,
+          "Opus": 218,
           "Claude": 103
         }
       },
       {
         "month": "2026-09",
-        "total": 328,
+        "total": 342,
         "families": {
-          "Opus": 154,
-          "Claude": 124,
+          "Opus": 167,
+          "Claude": 125,
           "Fable": 50
         }
       },
       {
         "month": "2026-10",
-        "total": 471,
+        "total": 378,
         "families": {
-          "Opus": 333,
+          "Opus": 253,
+          "Claude": 67,
           "Sonnet": 44,
-          "Claude": 80,
           "Fable": 15
         }
       },
       {
         "month": "2026-11",
-        "total": 597,
+        "total": 420,
         "families": {
-          "Claude": 133,
-          "Opus": 379,
-          "Sonnet": 67,
-          "Fable": 18
+          "Opus": 228,
+          "Claude": 109,
+          "Fable": 16,
+          "Sonnet": 67
         }
       },
       {
         "month": "2026-12",
-        "total": 28,
+        "total": 25,
         "families": {
-          "Opus": 28
+          "Fable": 2,
+          "Opus": 23
         }
       }
     ]
   },
-  "updatedAt": "2026-12-03"
+  "updatedAt": "2026-12-04"
 }
