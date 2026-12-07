@@ -1,26 +1,26 @@
 {
-  "generatedAt": "2026-12-06",
+  "generatedAt": "2026-12-07",
   "window": {
-    "since": "2025-12-06",
-    "until": "2026-12-06",
+    "since": "2025-12-07",
+    "until": "2026-12-07",
     "days": 365
   },
   "reposScanned": 152,
   "reposWithCommits": 151,
   "totals": {
-    "commits": 8860,
+    "commits": 8855,
     "ai": 6113,
     "share": 69,
-    "additions": 5640744,
-    "deletions": 802477
+    "additions": 5640603,
+    "deletions": 802359
   },
   "monthly": [
     {
       "period": "2025-12",
-      "commits": 33,
+      "commits": 28,
       "ai": 0,
-      "additions": 21540,
-      "deletions": 1765,
+      "additions": 21399,
+      "deletions": 1647,
       "aiAdditions": 0,
       "aiDeletions": 0,
       "share": 0
@@ -147,16 +147,6 @@
     }
   ],
   "weekly": [
-    {
-      "period": "2025-W49",
-      "commits": 5,
-      "ai": 0,
-      "additions": 141,
-      "deletions": 118,
-      "aiAdditions": 0,
-      "aiDeletions": 0,
-      "share": 0
-    },
     {
       "period": "2025-W50",
       "commits": 6,
@@ -743,26 +733,26 @@
     ],
     "private": {
       "repos": 142,
-      "commits": 8355,
+      "commits": 8350,
       "ai": 5756,
-      "additions": 5422400,
-      "deletions": 787492,
+      "additions": 5422259,
+      "deletions": 787374,
       "share": 68.9
     }
   },
   "prs": {
-    "sampled": 2903,
+    "sampled": 2902,
     "perRepoCap": 40,
     "truncatedCommitLists": 0,
     "ai": {
-      "count": 2144,
+      "count": 2143,
       "medianMergeHours": 0.1,
       "meanMergeHours": 14.7,
       "medianCommits": 1,
       "ciChecked": 1187,
       "ciPassed": 995,
       "ciPassRate": 83.8,
-      "medianLinesChanged": 71.5
+      "medianLinesChanged": 72
     },
     "human": {
       "count": 759,
@@ -783,10 +773,10 @@
       "perCommit": 527
     },
     "human": {
-      "commits": 2747,
-      "additions": 2739604,
-      "deletions": 480927,
-      "perCommit": 1172
+      "commits": 2742,
+      "additions": 2739463,
+      "deletions": 480809,
+      "perCommit": 1174
     }
   }
 }
