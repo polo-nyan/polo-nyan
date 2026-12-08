@@ -11,91 +11,91 @@
   "totalStars": 0,
   "totalForks": 0,
   "totalWatchers": 0,
-  "totalOpenIssues": 150,
-  "totalSizeMB": "1813.8",
+  "totalOpenIssues": 139,
+  "totalSizeMB": "1817.0",
   "languages": [
     {
-      "name": "PHP",
-      "bytes": 18941117,
-      "percentage": "19.0",
-      "repos": 39,
-      "color": "#4F5D95"
-    },
-    {
       "name": "Python",
-      "bytes": 17806087,
-      "percentage": "17.8",
+      "bytes": 19069912,
+      "percentage": "18.8",
       "repos": 65,
       "color": "#3572A5"
     },
     {
+      "name": "PHP",
+      "bytes": 18948319,
+      "percentage": "18.7",
+      "repos": 39,
+      "color": "#4F5D95"
+    },
+    {
       "name": "C#",
       "bytes": 15687698,
-      "percentage": "15.7",
+      "percentage": "15.5",
       "repos": 39,
       "color": "#178600"
     },
     {
       "name": "HTML",
       "bytes": 13908763,
-      "percentage": "13.9",
+      "percentage": "13.7",
       "repos": 55,
       "color": "#e34c26"
     },
     {
       "name": "TypeScript",
       "bytes": 9086562,
-      "percentage": "9.1",
+      "percentage": "9.0",
       "repos": 17,
       "color": "#3178c6"
     },
     {
       "name": "JavaScript",
       "bytes": 6930129,
-      "percentage": "6.9",
+      "percentage": "6.8",
       "repos": 55,
       "color": "#f1e05a"
     },
     {
       "name": "Go",
-      "bytes": 3814821,
+      "bytes": 3821353,
       "percentage": "3.8",
       "repos": 6,
       "color": "#00ADD8"
     },
     {
       "name": "Java",
-      "bytes": 3115664,
+      "bytes": 3118451,
       "percentage": "3.1",
       "repos": 2,
       "color": "#b07219"
     },
     {
       "name": "Shell",
-      "bytes": 2698177,
+      "bytes": 2698973,
       "percentage": "2.7",
-      "repos": 85,
+      "repos": 86,
       "color": "#89e051"
     },
     {
       "name": "CSS",
       "bytes": 1869654,
-      "percentage": "1.9",
+      "percentage": "1.8",
       "repos": 51,
       "color": "#563d7c"
     }
   ],
-  "topLanguage": "PHP",
-  "totalCommits": 1726,
-  "avgCommitsPerRepo": "57.5",
+  "topLanguage": "Python",
+  "totalCommits": 2232,
+  "avgCommitsPerRepo": "74.4",
   "medianCommits": 28,
-  "recentCommits": 23,
+  "recentCommits": 7,
   "avgRepoAge": "0.7",
-  "estimatedTotalFiles": 27768,
-  "avgFilesPerRepo": 178,
-  "estimatedTotalLines": 20136324,
-  "avgLinesPerRepo": 129079,
-  "avgLinesPerFile": 727,
+  "estimatedTotalFiles": 36660,
+  "avgFilesPerRepo": 235,
+  "estimatedTotalLines": 20448480,
+  "avgLinesPerRepo": 131080,
+  "avgLinesPerFile": 559,
   "archivedRepos": 8,
   "activeRepos": 148,
   "forkedRepos": 3,
@@ -157,7 +157,7 @@
     {
       "name": "catboy-registry",
       "url": "https://github.com/smol-kitten/catboy-registry",
-      "pushedAt": "2026-12-07",
+      "pushedAt": "2026-12-08",
       "description": "Source of truth for the catboy.systems / m-schneider.cc IANA enterprise arc: OID registry, protocol specs (X.509, CMS, SNMP, DHCP, syslog, DNS-SD, media types) and generated constants",
       "language": "Go Template",
       "fork": false,
@@ -165,21 +165,31 @@
       "private": false
     },
     {
-      "name": "polo-nyan",
-      "url": "https://github.com/polo-nyan/polo-nyan",
-      "pushedAt": "2026-12-06",
-      "description": "Config files for my GitHub profile.",
-      "language": "Shell",
+      "name": "common-ressources",
+      "url": "https://github.com/smol-kitten/common-ressources",
+      "pushedAt": "2026-12-08",
+      "description": "Ressources i might or might not need more often",
+      "language": "Lua",
       "fork": false,
       "archived": false,
       "private": false
     },
     {
-      "name": "common-ressources",
-      "url": "https://github.com/smol-kitten/common-ressources",
-      "pushedAt": "2026-12-03",
-      "description": "Ressources i might or might not need more often",
-      "language": "Lua",
+      "name": "MinecraftThroughTime",
+      "url": "https://github.com/smol-kitten/MinecraftThroughTime",
+      "pushedAt": "2026-12-08",
+      "description": "Tool to change MC Versions at specific dates from a profile",
+      "language": "C#",
+      "fork": false,
+      "archived": false,
+      "private": false
+    },
+    {
+      "name": "polo-nyan",
+      "url": "https://github.com/polo-nyan/polo-nyan",
+      "pushedAt": "2026-12-07",
+      "description": "Config files for my GitHub profile.",
+      "language": "Shell",
       "fork": false,
       "archived": false,
       "private": false
@@ -220,16 +230,6 @@
       "pushedAt": "2026-11-19",
       "description": "Shared composite actions + reusable workflows for the fleet. Consume by tag (@v1), never @main.",
       "language": "Python",
-      "fork": false,
-      "archived": false,
-      "private": false
-    },
-    {
-      "name": "MinecraftThroughTime",
-      "url": "https://github.com/smol-kitten/MinecraftThroughTime",
-      "pushedAt": "2026-11-17",
-      "description": "Tool to change MC Versions at specific dates from a profile",
-      "language": "C#",
       "fork": false,
       "archived": false,
       "private": false
@@ -277,100 +277,100 @@
   ],
   "activity": {
     "window": "past 12 months",
-    "totalContributions": 15755,
-    "currentStreakDays": 68,
+    "totalContributions": 16360,
+    "currentStreakDays": 1,
     "longestStreakDays": 68,
-    "last30d": 2314,
-    "last90d": 8233,
-    "activeDays": 246,
+    "last30d": 2451,
+    "last90d": 8340,
+    "activeDays": 249,
     "busiestDay": {
       "date": "2026-09-23",
       "count": 453
     }
   },
   "prsAllTime": {
-    "opened": 6442,
-    "merged": 6201,
-    "mergeRate": "96.3"
+    "opened": 6465,
+    "merged": 6235,
+    "mergeRate": "96.4"
   },
   "commitPatterns": {
     "byHour": [
-      119,
-      100,
-      39,
-      25,
-      82,
-      191,
-      178,
-      211,
-      261,
-      242,
-      312,
-      310,
-      225,
-      185,
-      205,
-      241,
-      164,
-      130,
       125,
-      142,
-      163,
-      186,
-      125,
-      153
+      113,
+      61,
+      34,
+      102,
+      201,
+      228,
+      243,
+      306,
+      272,
+      347,
+      350,
+      247,
+      213,
+      237,
+      274,
+      169,
+      139,
+      129,
+      165,
+      195,
+      222,
+      139,
+      155
     ],
     "byWeekday": [
-      519,
-      674,
-      663,
-      925,
-      493,
-      415,
-      425
+      647,
+      657,
+      659,
+      1033,
+      609,
+      537,
+      524
     ],
-    "topHour": 10,
+    "topHour": 11,
     "topWeekday": "Wed",
-    "sampleSize": 4114
+    "sampleSize": 4666
   },
   "ci": {
     "reposScanned": 30,
     "reposWithWorkflows": 30,
     "workflowsPct": "100",
     "runsSampled": 448,
-    "successRate": "96.9"
+    "successRate": "90.0"
   },
   "ai": {
     "enabled": true,
-    "totalAICommits": 2768,
-    "totalCoauthorMentions": 4781,
-    "scannedCommits": 4114,
-    "assistRate": "67.3",
+    "totalAICommits": 3230,
+    "totalCoauthorMentions": 5308,
+    "scannedCommits": 4666,
+    "assistRate": "69.2",
     "topFamily": "Opus",
     "topModel": "Opus 4.8",
     "familyOrder": [
       "Opus",
       "Claude",
-      "Sonnet",
       "Fable",
+      "Sonnet",
       "Other AI"
     ],
     "families": [
       {
         "family": "Opus",
-        "count": 2034
+        "count": 2092
       },
       {
         "family": "Claude",
-        "count": 511
+        "count": 881
+      },
+      {
+        "family": "Fable",
+        "count": 135
       },
       {
         "family": "Sonnet",
         "count": 121
-      },
-      {
-        "family": "Fable",
-        "count": 101
       },
       {
         "family": "Other AI",
@@ -380,15 +380,15 @@
     "topModels": [
       {
         "model": "Opus 4.8",
-        "count": 1184
-      },
-      {
-        "model": "Opus 5.5",
-        "count": 793
+        "count": 1176
       },
       {
         "model": "Claude (unspecified)",
-        "count": 511
+        "count": 881
+      },
+      {
+        "model": "Opus 5.5",
+        "count": 859
       },
       {
         "model": "Sonnet 5.5",
@@ -396,19 +396,19 @@
       },
       {
         "model": "Fable 5.1",
-        "count": 67
+        "count": 64
       },
       {
         "model": "Opus 5",
         "count": 57
       },
       {
-        "model": "Fable 5",
-        "count": 18
+        "model": "Fable 5.2",
+        "count": 42
       },
       {
-        "model": "Fable 5.2",
-        "count": 16
+        "model": "Fable 5",
+        "count": 29
       },
       {
         "model": "Sonnet 4.6",
@@ -445,68 +445,69 @@
       },
       {
         "month": "2026-06",
-        "total": 258,
+        "total": 257,
         "families": {
+          "Opus": 186,
           "Claude": 67,
-          "Opus": 187,
           "Sonnet": 4
         }
       },
       {
         "month": "2026-07",
-        "total": 755,
+        "total": 762,
         "families": {
-          "Opus": 735,
-          "Claude": 2,
-          "Fable": 18
+          "Opus": 731,
+          "Fable": 29,
+          "Claude": 2
         }
       },
       {
         "month": "2026-08",
-        "total": 324,
+        "total": 346,
         "families": {
-          "Claude": 104,
-          "Opus": 220
+          "Opus": 214,
+          "Claude": 132
         }
       },
       {
         "month": "2026-09",
-        "total": 323,
+        "total": 670,
         "families": {
-          "Opus": 149,
-          "Claude": 124,
-          "Fable": 50
+          "Opus": 164,
+          "Claude": 460,
+          "Fable": 46
         }
       },
       {
         "month": "2026-10",
-        "total": 467,
+        "total": 501,
         "families": {
-          "Opus": 327,
+          "Opus": 357,
+          "Claude": 86,
           "Sonnet": 44,
-          "Claude": 82,
           "Fable": 15
         }
       },
       {
         "month": "2026-11",
-        "total": 594,
+        "total": 640,
         "families": {
-          "Claude": 132,
-          "Opus": 379,
-          "Fable": 16,
+          "Opus": 402,
+          "Claude": 133,
+          "Fable": 38,
           "Sonnet": 67
         }
       },
       {
         "month": "2026-12",
-        "total": 39,
+        "total": 46,
         "families": {
-          "Fable": 2,
-          "Opus": 37
+          "Opus": 38,
+          "Fable": 7,
+          "Claude": 1
         }
       }
     ]
   },
-  "updatedAt": "2026-12-07"
+  "updatedAt": "2026-12-08"
 }
