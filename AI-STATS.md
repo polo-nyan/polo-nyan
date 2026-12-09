@@ -10,7 +10,7 @@ How much of my code is written together with an AI assistant, and whether that c
 
 | AI-assisted share | Commits scanned | Repositories | Lines added / removed |
 |:--:|:--:|:--:|:--:|
-| **70.6%** <sub>6,663 of 9,436 commits</sub> | **9,436** <sub>2025-12-08 → 2026-12-08</sub> | **151** <sub>with commits in the window</sub> | **+5,918,894** / **−869,687** |
+| **70.4%** <sub>6,762 of 9,602 commits</sub> | **9,602** <sub>2025-12-09 → 2026-12-09</sub> | **151** <sub>with commits in the window</sub> | **+6,017,868** / **−877,821** |
 
 ## Share of AI-assisted commits over time
 
@@ -37,9 +37,9 @@ Share of my commits per month that carry an AI co-author trailer (bars span 0–
 | 2026-07 | 61.1% | 1157 / 1895 |
 | 2026-08 | 82% | 694 / 846 |
 | 2026-09 | 91.6% | 1425 / 1556 |
-| 2026-10 | 76.3% | 1490 / 1953 |
-| 2026-11 | 89.3% | 1453 / 1627 |
-| 2026-12 | 74.3% | 107 / 144 |
+| 2026-10 | 76.3% | 1494 / 1957 |
+| 2026-11 | 89.2% | 1463 / 1640 |
+| 2026-12 | 65.5% | 192 / 293 |
 
 </details>
 
@@ -48,7 +48,7 @@ Share of my commits per month that carry an AI co-author trailer (bars span 0–
 
 ```
 AI share   ▂▅▆▆▃▅██▆▆▇██▇▇▇▇▆▅▆▆█▇██▅
-commits    ▃▇▄▇▇█▄▂▄▃▅▆▂▅█▇▆▇▆▆▅█▇▃▂▂
+commits    ▃▇▄▇▇█▄▂▄▃▅▆▂▅█▇▆▇▆▆▅█▇▃▂▄
 ```
 
 | Week | AI / all | Share |
@@ -69,16 +69,16 @@ commits    ▃▇▄▇▇█▄▂▄▃▅▆▂▅█▇▆▇▆▆▅█▇
 | 2026-W38 | 259 / 330 | 78.5% |
 | 2026-W39 | 480 / 531 | 90.4% |
 | 2026-W40 | 377 / 452 | 83.4% |
-| 2026-W41 | 344 / 375 | 91.7% |
-| 2026-W42 | 387 / 498 | 77.7% |
+| 2026-W41 | 345 / 376 | 91.8% |
+| 2026-W42 | 390 / 501 | 77.8% |
 | 2026-W43 | 248 / 407 | 60.9% |
 | 2026-W44 | 342 / 439 | 77.9% |
-| 2026-W45 | 217 / 301 | 72.1% |
-| 2026-W46 | 519 / 556 | 93.3% |
+| 2026-W45 | 223 / 308 | 72.4% |
+| 2026-W46 | 523 / 562 | 93.1% |
 | 2026-W47 | 457 / 496 | 92.1% |
 | 2026-W48 | 185 / 191 | 96.9% |
 | 2026-W49 | 81 / 87 | 93.1% |
-| 2026-W50 | 46 / 77 | 59.7% |
+| 2026-W50 | 131 / 226 | 58% |
 
 </details>
 
@@ -88,7 +88,7 @@ Public repositories by name, ordered by commits in the window. Private, forked a
 
 | Repository | Share | | AI / all commits |
 |:--|:--|--:|--:|
-| [netpaw](https://github.com/smol-kitten/netpaw) <sub>smol-kitten</sub> | `███████████████░░░░░` | 76.6% | 177 / 231 |
+| [netpaw](https://github.com/smol-kitten/netpaw) <sub>smol-kitten</sub> | `███████████████░░░░░` | 75.5% | 185 / 245 |
 | [common-ressources](https://github.com/smol-kitten/common-ressources) <sub>smol-kitten</sub> | `████████████████░░░░` | 78.5% | 62 / 79 |
 | [web-core](https://github.com/smol-kitten/web-core) <sub>smol-kitten</sub> | `███████░░░░░░░░░░░░░` | 32.8% | 19 / 58 |
 | [pawkit-docgen](https://github.com/smol-kitten/pawkit-docgen) <sub>smol-kitten</sub> | `████████████████████` | 97.7% | 42 / 43 |
@@ -96,20 +96,20 @@ Public repositories by name, ordered by commits in the window. Private, forked a
 | [catboy-registry](https://github.com/smol-kitten/catboy-registry) <sub>smol-kitten</sub> | `███████████░░░░░░░░░` | 57.1% | 16 / 28 |
 | [netpaw-site](https://github.com/smol-kitten/netpaw-site) <sub>smol-kitten</sub> | `████████████████████` | 100% | 9 / 9 |
 | [.github](https://github.com/smol-kitten/.github) <sub>smol-kitten</sub> | `█████░░░░░░░░░░░░░░░` | 25% | 1 / 4 |
-| *142 private / other repos* | `██████████████░░░░░░` | 70.6% | 6,305 / 8,929 |
+| *142 private / other repos* | `██████████████░░░░░░` | 70.4% | 6,396 / 9,081 |
 
 ## Pull requests: with and without AI commits
 
-2,910 merged pull requests sampled (up to 40 most recent per repository, bot authors excluded). A PR counts as "with AI" when at least one of its commits is AI-assisted.
+2,914 merged pull requests sampled (up to 40 most recent per repository, bot authors excluded). A PR counts as "with AI" when at least one of its commits is AI-assisted.
 
 | | With AI commits | Without AI commits |
 |:--|--:|--:|
-| Pull requests | **2,155** | **755** |
+| Pull requests | **2,166** | **748** |
 | Median time to merge | **6 min** | **0 min** |
-| Mean time to merge | 22.0 h | 47.2 h |
+| Mean time to merge | 25.0 h | 46.6 h |
 | Median commits per PR | 1 | 1 |
-| Median lines changed per PR | 71 | 17 |
-| CI pass rate of the head commit | 84.3% <sub>n = 1,189</sub> | 47% <sub>n = 664</sub> |
+| Median lines changed per PR | 71.5 | 17 |
+| CI pass rate of the head commit | 84.2% <sub>n = 1,187</sub> | 47.2% <sub>n = 659</sub> |
 
 <sub>CI pass rates describe different kinds of PRs (small manual fixes vs assisted feature work), not an effect of AI use; failures include infrastructure noise.</sub>
 
@@ -119,10 +119,10 @@ Public repositories by name, ordered by commits in the window. Private, forked a
 
 | | AI-assisted commits | Human-only commits |
 |:--|--:|--:|
-| Commits | 6,663 | 2,773 |
-| Lines added | +3,077,601 | +2,841,293 |
-| Lines removed | −382,319 | −487,368 |
-| Lines changed per commit | **519** | **1,200** |
+| Commits | 6,762 | 2,840 |
+| Lines added | +3,153,168 | +2,864,700 |
+| Lines removed | −388,604 | −489,217 |
+| Lines changed per commit | **524** | **1,181** |
 
 <details>
 <summary>Lines changed per month (bar = AI-assisted share of the month's volume, scaled to the busiest month)</summary>
@@ -138,9 +138,9 @@ Public repositories by name, ordered by commits in the window. Private, forked a
 | 2026-07 | `██████████░░░░░░░░░░` | 739,584 | 907,587 |
 | 2026-08 | `█████░░░░░░░░░░░░░░░` | 334,125 | 468,981 |
 | 2026-09 | `██████████████░░░░░░` | 1,015,680 | 1,473,128 |
-| 2026-10 | `█████████░░░░░░░░░░░` | 651,213 | 1,231,522 |
-| 2026-11 | `██████░░░░░░░░░░░░░░` | 413,331 | 673,096 |
-| 2026-12 | `██░░░░░░░░░░░░░░░░░░` | 115,987 | 251,637 |
+| 2026-10 | `█████████░░░░░░░░░░░` | 652,058 | 1,232,367 |
+| 2026-11 | `██████░░░░░░░░░░░░░░` | 423,730 | 693,881 |
+| 2026-12 | `███░░░░░░░░░░░░░░░░░` | 186,595 | 337,115 |
 
 </details>
 
@@ -155,4 +155,4 @@ Public repositories by name, ordered by commits in the window. Private, forked a
 
 Numbers are rebuilt daily by [`update-stats.yml`](.github/workflows/update-stats.yml); the collector is [`scripts/collect-ai-stats.mjs`](scripts/collect-ai-stats.mjs) and the renderer [`scripts/build-ai-stats.sh`](scripts/build-ai-stats.sh). Back to the [profile](README.md).
 
-<sub>Last updated 2026-12-08.</sub>
+<sub>Last updated 2026-12-09.</sub>
