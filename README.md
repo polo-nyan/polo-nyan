@@ -28,12 +28,12 @@ Hi, I'm Marc (`polo-nyan`), a self-taught hobby developer from Germany. I build 
 
 | Repository | Description | Language | Last push |
 |:--|:--|:--|:--|
-| [catboy-registry](https://github.com/smol-kitten/catboy-registry) | Source of truth for the catboy.systems / m-schneider.cc IANA enterprise arc: OID regist… | Go Template | 2026‑12‑10 |
+| [catboy-registry](https://github.com/smol-kitten/catboy-registry) | Source of truth for the catboy.systems / m-schneider.cc IANA enterprise arc: OID regist… | Go Template | 2026‑12‑11 |
+| [.github](https://github.com/catboyarchives/.github) | Catboy Archives organization profile |  | 2026‑12‑11 |
 | [common-ressources](https://github.com/smol-kitten/common-ressources) | Ressources i might or might not need more often | Lua | 2026‑12‑10 |
 | [netpaw](https://github.com/smol-kitten/netpaw) | Static-IP profiles for Windows network admins — tray tool with hotkeys, multi-subnet se… | C# | 2026‑12‑09 |
 | [MinecraftThroughTime](https://github.com/smol-kitten/MinecraftThroughTime) | Tool to change MC Versions at specific dates from a profile | C# | 2026‑12‑08 |
 | [pawkit-docgen](https://github.com/smol-kitten/pawkit-docgen) | Deterministic code-index + wiki generators for the pawkit agent toolkit (public CI mirr… | Python | 2026‑11‑26 |
-| [web-core](https://github.com/smol-kitten/web-core) | Base images for php8.4 nginx/apache2 | HTML | 2026‑11‑19 |
 
 </details>
 
@@ -41,7 +41,7 @@ Hi, I'm Marc (`polo-nyan`), a self-taught hobby developer from Germany. I build 
 
 | Repositories | Contributions <sub>12 mo</sub> | Active days <sub>12 mo</sub> | PRs merged | CI success |
 |:--:|:--:|:--:|:--:|:--:|
-| **156** <sub>13 public · 143 private</sub> | **16,606** | **251** | **6,314** <sub>of 6,530 · 96.7%</sub> | **96.2%** <sub>of 449 runs</sub> |
+| **158** <sub>14 public · 144 private</sub> | **16,686** | **252** | **6,338** <sub>of 6,556 · 96.7%</sub> | **96.4%** <sub>of 449 runs</sub> |
 
 **Languages** <sub>by bytes across all repos, incl. private</sub>
 
@@ -57,15 +57,15 @@ Hi, I'm Marc (`polo-nyan`), a self-taught hobby developer from Germany. I build 
 
 | Language | Share | Repos |
 |:--|--:|--:|
-| Python | 18.9% | 65 |
-| PHP | 18.7% | 39 |
+| Python | 19.1% | 66 |
+| PHP | 18.7% | 40 |
 | C# | 15.4% | 39 |
-| HTML | 13.7% | 55 |
+| HTML | 13.6% | 55 |
 | TypeScript | 8.9% | 17 |
 | JavaScript | 6.8% | 55 |
 | Go | 3.8% | 6 |
 | Java | 3.2% | 2 |
-| Shell | 2.7% | 86 |
+| Shell | 2.7% | 87 |
 | CSS | 1.8% | 51 |
 
 </details>
@@ -75,15 +75,15 @@ Hi, I'm Marc (`polo-nyan`), a self-taught hobby developer from Germany. I build 
 
 | Contributions <sub>past 12 months, incl. private</sub> | |
 |:--|--:|
-| Last 30 / 90 days | **2,601** / **8,522** |
-| Current streak | **3 days** |
+| Last 30 / 90 days | **2,515** / **8,587** |
+| Current streak | **4 days** |
 | Longest streak | **68 days** |
 | Busiest day | **453** <sub>2026-09-23</sub> |
 
-**Commit clock** <sub>UTC, 4780 sampled commits · busiest: Wed around 10:00</sub>
+**Commit clock** <sub>UTC, 4605 sampled commits · busiest: Wed around 10:00</sub>
 
 ```
-00h ▄▃▂▂▃▅▆▆▇▇██▆▅▆▆▄▄▄▄▅▅▄▄ 23h
+00h ▃▃▂▂▃▅▅▆▇▆██▆▅▆▆▄▄▃▄▄▅▄▄ 23h
 ```
 
 **Repositories created per year**
@@ -96,11 +96,11 @@ Hi, I'm Marc (`polo-nyan`), a self-taught hobby developer from Germany. I build 
 | 2023 | `█░░░░░░░░░░░` | 4 |
 | 2024 | `█░░░░░░░░░░░` | 8 |
 | 2025 | `███░░░░░░░░░` | 29 |
-| 2026 | `████████████` | 103 |
+| 2026 | `████████████` | 105 |
 
 </details>
 
-<sub>AI pair-programming: **67.9%** of recent commits carry an AI co-author trailer. Full analysis in [AI-STATS.md](AI-STATS.md).</sub>
+<sub>AI pair-programming: **69.1%** of recent commits carry an AI co-author trailer. Full analysis in [AI-STATS.md](AI-STATS.md).</sub>
 
 ## 🧰 Toolbox
 
@@ -124,4 +124,4 @@ Hi, I'm Marc (`polo-nyan`), a self-taught hobby developer from Germany. I build 
 
 <sub>Rebuilt every morning by a self-hosted runner, usually before I have had coffee. Private project names are never shown here, only counts. If the stats look stale the pipeline is down and development continues on a private Gitea mirror.</sub>
 
-<sub>Last updated 2026-12-10.</sub>
+<sub>Last updated 2026-12-11.</sub>
