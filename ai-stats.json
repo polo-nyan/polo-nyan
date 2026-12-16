@@ -1,26 +1,26 @@
 {
-  "generatedAt": "2026-12-15",
+  "generatedAt": "2026-12-16",
   "window": {
-    "since": "2025-12-15",
-    "until": "2026-12-15",
+    "since": "2025-12-16",
+    "until": "2026-12-16",
     "days": 365
   },
   "reposScanned": 153,
   "reposWithCommits": 152,
   "totals": {
-    "commits": 9779,
-    "ai": 6880,
+    "commits": 9791,
+    "ai": 6897,
     "share": 70.4,
-    "additions": 6132862,
-    "deletions": 892523
+    "additions": 6138311,
+    "deletions": 900932
   },
   "monthly": [
     {
       "period": "2025-12",
-      "commits": 22,
+      "commits": 12,
       "ai": 0,
-      "additions": 9217,
-      "deletions": 544,
+      "additions": 637,
+      "deletions": 448,
       "aiAdditions": 0,
       "aiDeletions": 0,
       "share": 0
@@ -137,22 +137,22 @@
     },
     {
       "period": "2026-12",
-      "commits": 473,
-      "ai": 308,
-      "additions": 394102,
-      "deletions": 74530,
-      "aiAdditions": 192111,
-      "aiDeletions": 56936,
-      "share": 65.1
+      "commits": 495,
+      "ai": 325,
+      "additions": 408131,
+      "deletions": 83035,
+      "aiAdditions": 199444,
+      "aiDeletions": 61218,
+      "share": 65.7
     }
   ],
   "weekly": [
     {
       "period": "2025-W51",
-      "commits": 22,
+      "commits": 12,
       "ai": 0,
-      "additions": 9217,
-      "deletions": 544,
+      "additions": 637,
+      "deletions": 448,
       "aiAdditions": 0,
       "aiDeletions": 0,
       "share": 0
@@ -639,13 +639,13 @@
     },
     {
       "period": "2026-W51",
-      "commits": 89,
-      "ai": 57,
-      "additions": 38201,
-      "deletions": 11339,
-      "aiAdditions": 17417,
-      "aiDeletions": 4695,
-      "share": 64
+      "commits": 111,
+      "ai": 74,
+      "additions": 52230,
+      "deletions": 19844,
+      "aiAdditions": 24750,
+      "aiDeletions": 8977,
+      "share": 66.7
     }
   ],
   "repos": {
@@ -743,50 +743,50 @@
     ],
     "private": {
       "repos": 143,
-      "commits": 9258,
-      "ai": 6514,
-      "additions": 5909948,
-      "deletions": 877070,
-      "share": 70.4
+      "commits": 9270,
+      "ai": 6531,
+      "additions": 5915397,
+      "deletions": 885479,
+      "share": 70.5
     }
   },
   "prs": {
-    "sampled": 2934,
+    "sampled": 2932,
     "perRepoCap": 40,
     "truncatedCommitLists": 1,
     "ai": {
-      "count": 2187,
+      "count": 2186,
       "medianMergeHours": 0.1,
       "meanMergeHours": 25,
       "medianCommits": 1,
-      "ciChecked": 1159,
-      "ciPassed": 974,
-      "ciPassRate": 84,
-      "medianLinesChanged": 71
+      "ciChecked": 1128,
+      "ciPassed": 943,
+      "ciPassRate": 83.6,
+      "medianLinesChanged": 70
     },
     "human": {
-      "count": 747,
+      "count": 746,
       "medianMergeHours": 0,
       "meanMergeHours": 46.5,
       "medianCommits": 1,
-      "ciChecked": 657,
+      "ciChecked": 656,
       "ciPassed": 310,
-      "ciPassRate": 47.2,
-      "medianLinesChanged": 18
+      "ciPassRate": 47.3,
+      "medianLinesChanged": 17.5
     }
   },
   "lines": {
     "ai": {
-      "commits": 6880,
-      "additions": 3209685,
-      "deletions": 394896,
+      "commits": 6897,
+      "additions": 3217018,
+      "deletions": 399178,
       "perCommit": 524
     },
     "human": {
-      "commits": 2899,
-      "additions": 2923177,
-      "deletions": 497627,
-      "perCommit": 1180
+      "commits": 2894,
+      "additions": 2921293,
+      "deletions": 501754,
+      "perCommit": 1183
     }
   }
 }
