@@ -3,14 +3,14 @@
 <text x="0" y="19.0" fill="#1f2328" dominant-baseline="middle">C++</text>
 <rect x="224" y="10.0" width="366" height="18" rx="6" fill="#eaeef2"/>
 <rect x="224" y="10.0" width="366" height="18" rx="6" fill="#f34b7d"/>
-<text x="718" y="19.0" fill="#57606a" text-anchor="end" dominant-baseline="middle">31.5% · 4 repos</text>
+<text x="718" y="19.0" fill="#57606a" text-anchor="end" dominant-baseline="middle">31.4% · 4 repos</text>
 <text x="0" y="49.0" fill="#1f2328" dominant-baseline="middle">Python</text>
 <rect x="224" y="40.0" width="366" height="18" rx="6" fill="#eaeef2"/>
-<rect x="224" y="40.0" width="155" height="18" rx="6" fill="#3572A5"/>
-<text x="718" y="49.0" fill="#57606a" text-anchor="end" dominant-baseline="middle">13.3% · 67 repos</text>
+<rect x="224" y="40.0" width="156" height="18" rx="6" fill="#3572A5"/>
+<text x="718" y="49.0" fill="#57606a" text-anchor="end" dominant-baseline="middle">13.4% · 67 repos</text>
 <text x="0" y="79.0" fill="#1f2328" dominant-baseline="middle">PHP</text>
 <rect x="224" y="70.0" width="366" height="18" rx="6" fill="#eaeef2"/>
-<rect x="224" y="70.0" width="145" height="18" rx="6" fill="#4F5D95"/>
+<rect x="224" y="70.0" width="146" height="18" rx="6" fill="#4F5D95"/>
 <text x="718" y="79.0" fill="#57606a" text-anchor="end" dominant-baseline="middle">12.5% · 40 repos</text>
 <text x="0" y="109.0" fill="#1f2328" dominant-baseline="middle">C#</text>
 <rect x="224" y="100.0" width="366" height="18" rx="6" fill="#eaeef2"/>
@@ -22,7 +22,7 @@
 <text x="718" y="139.0" fill="#57606a" text-anchor="end" dominant-baseline="middle">9.1% · 56 repos</text>
 <text x="0" y="169.0" fill="#1f2328" dominant-baseline="middle">TypeScript</text>
 <rect x="224" y="160.0" width="366" height="18" rx="6" fill="#eaeef2"/>
-<rect x="224" y="160.0" width="70" height="18" rx="6" fill="#3178c6"/>
-<text x="718" y="169.0" fill="#57606a" text-anchor="end" dominant-baseline="middle">6.0% · 17 repos</text>
+<rect x="224" y="160.0" width="71" height="18" rx="6" fill="#3178c6"/>
+<text x="718" y="169.0" fill="#57606a" text-anchor="end" dominant-baseline="middle">6.1% · 17 repos</text>
 </g>
 </svg>

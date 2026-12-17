@@ -1,26 +1,26 @@
 {
-  "generatedAt": "2026-12-16",
+  "generatedAt": "2026-12-17",
   "window": {
-    "since": "2025-12-16",
-    "until": "2026-12-16",
+    "since": "2025-12-17",
+    "until": "2026-12-17",
     "days": 365
   },
   "reposScanned": 154,
   "reposWithCommits": 153,
   "totals": {
-    "commits": 9876,
-    "ai": 6950,
+    "commits": 9977,
+    "ai": 7021,
     "share": 70.4,
-    "additions": 9218673,
-    "deletions": 907558
+    "additions": 9247860,
+    "deletions": 927849
   },
   "monthly": [
     {
       "period": "2025-12",
-      "commits": 12,
+      "commits": 1,
       "ai": 0,
-      "additions": 637,
-      "deletions": 448,
+      "additions": 22,
+      "deletions": 22,
       "aiAdditions": 0,
       "aiDeletions": 0,
       "share": 0
@@ -137,22 +137,22 @@
     },
     {
       "period": "2026-12",
-      "commits": 580,
-      "ai": 378,
-      "additions": 3488493,
-      "deletions": 89661,
-      "aiAdditions": 207194,
-      "aiDeletions": 64665,
-      "share": 65.2
+      "commits": 692,
+      "ai": 449,
+      "additions": 3518295,
+      "deletions": 110378,
+      "aiAdditions": 221014,
+      "aiDeletions": 73773,
+      "share": 64.9
     }
   ],
   "weekly": [
     {
       "period": "2025-W51",
-      "commits": 12,
+      "commits": 1,
       "ai": 0,
-      "additions": 637,
-      "deletions": 448,
+      "additions": 22,
+      "deletions": 22,
       "aiAdditions": 0,
       "aiDeletions": 0,
       "share": 0
@@ -639,13 +639,13 @@
     },
     {
       "period": "2026-W51",
-      "commits": 196,
-      "ai": 127,
-      "additions": 3132592,
-      "deletions": 26470,
-      "aiAdditions": 32500,
-      "aiDeletions": 12424,
-      "share": 64.8
+      "commits": 308,
+      "ai": 198,
+      "additions": 3162394,
+      "deletions": 47187,
+      "aiAdditions": 46320,
+      "aiDeletions": 21532,
+      "share": 64.3
     }
   ],
   "repos": {
@@ -674,11 +674,11 @@
         "name": "web-core",
         "owner": "smol-kitten",
         "url": "https://github.com/smol-kitten/web-core",
-        "commits": 58,
+        "commits": 55,
         "ai": 19,
-        "share": 32.8,
-        "additions": 6568,
-        "deletions": 3650
+        "share": 34.5,
+        "additions": 6116,
+        "deletions": 3302
       },
       {
         "name": "pawkit-docgen",
@@ -743,50 +743,50 @@
     ],
     "private": {
       "repos": 144,
-      "commits": 9355,
-      "ai": 6584,
-      "additions": 8995759,
-      "deletions": 892105,
+      "commits": 9459,
+      "ai": 6655,
+      "additions": 9025398,
+      "deletions": 912744,
       "share": 70.4
     }
   },
   "prs": {
-    "sampled": 2933,
+    "sampled": 2939,
     "perRepoCap": 40,
-    "truncatedCommitLists": 1,
+    "truncatedCommitLists": 0,
     "ai": {
-      "count": 2187,
+      "count": 2197,
       "medianMergeHours": 0.1,
-      "meanMergeHours": 24.9,
+      "meanMergeHours": 24.8,
       "medianCommits": 1,
-      "ciChecked": 1126,
-      "ciPassed": 941,
-      "ciPassRate": 83.6,
-      "medianLinesChanged": 69
+      "ciChecked": 1132,
+      "ciPassed": 947,
+      "ciPassRate": 83.7,
+      "medianLinesChanged": 70
     },
     "human": {
-      "count": 746,
+      "count": 742,
       "medianMergeHours": 0,
-      "meanMergeHours": 46.5,
+      "meanMergeHours": 46.8,
       "medianCommits": 1,
-      "ciChecked": 656,
-      "ciPassed": 310,
-      "ciPassRate": 47.3,
-      "medianLinesChanged": 17.5
+      "ciChecked": 653,
+      "ciPassed": 307,
+      "ciPassRate": 47,
+      "medianLinesChanged": 18
     }
   },
   "lines": {
     "ai": {
-      "commits": 6950,
-      "additions": 3224768,
-      "deletions": 402625,
-      "perCommit": 522
+      "commits": 7021,
+      "additions": 3238588,
+      "deletions": 411733,
+      "perCommit": 520
     },
     "human": {
-      "commits": 2926,
-      "additions": 5993905,
-      "deletions": 504933,
-      "perCommit": 2221
+      "commits": 2956,
+      "additions": 6009272,
+      "deletions": 516116,
+      "perCommit": 2208
     }
   }
 }
