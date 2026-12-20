@@ -1,18 +1,18 @@
 {
-  "generatedAt": "2026-12-18",
+  "generatedAt": "2026-12-20",
   "window": {
-    "since": "2025-12-18",
-    "until": "2026-12-18",
+    "since": "2025-12-20",
+    "until": "2026-12-20",
     "days": 365
   },
   "reposScanned": 155,
   "reposWithCommits": 154,
   "totals": {
-    "commits": 10137,
-    "ai": 7132,
-    "share": 70.4,
-    "additions": 9281095,
-    "deletions": 931631
+    "commits": 10163,
+    "ai": 7147,
+    "share": 70.3,
+    "additions": 9300838,
+    "deletions": 932240
   },
   "monthly": [
     {
@@ -127,13 +127,13 @@
     },
     {
       "period": "2026-12",
-      "commits": 842,
-      "ai": 549,
-      "additions": 3549965,
-      "deletions": 114018,
-      "aiAdditions": 237293,
-      "aiDeletions": 75939,
-      "share": 65.2
+      "commits": 868,
+      "ai": 564,
+      "additions": 3569708,
+      "deletions": 114627,
+      "aiAdditions": 243989,
+      "aiDeletions": 76480,
+      "share": 65
     }
   ],
   "weekly": [
@@ -619,13 +619,13 @@
     },
     {
       "period": "2026-W51",
-      "commits": 456,
-      "ai": 297,
-      "additions": 3192204,
-      "deletions": 50644,
-      "aiAdditions": 62585,
-      "aiDeletions": 23689,
-      "share": 65.1
+      "commits": 482,
+      "ai": 312,
+      "additions": 3211947,
+      "deletions": 51253,
+      "aiAdditions": 69281,
+      "aiDeletions": 24230,
+      "share": 64.7
     }
   ],
   "repos": {
@@ -654,11 +654,11 @@
         "name": "web-core",
         "owner": "smol-kitten",
         "url": "https://github.com/smol-kitten/web-core",
-        "commits": 55,
-        "ai": 19,
-        "share": 34.5,
-        "additions": 6116,
-        "deletions": 3302
+        "commits": 57,
+        "ai": 20,
+        "share": 35.1,
+        "additions": 6146,
+        "deletions": 3306
       },
       {
         "name": "pawkit-docgen",
@@ -723,25 +723,25 @@
     ],
     "private": {
       "repos": 145,
-      "commits": 9603,
-      "ai": 6756,
-      "additions": 9054329,
-      "deletions": 916022,
-      "share": 70.4
+      "commits": 9627,
+      "ai": 6770,
+      "additions": 9074042,
+      "deletions": 916627,
+      "share": 70.3
     }
   },
   "prs": {
-    "sampled": 2948,
+    "sampled": 2956,
     "perRepoCap": 40,
     "truncatedCommitLists": 0,
     "ai": {
-      "count": 2209,
+      "count": 2217,
       "medianMergeHours": 0.1,
-      "meanMergeHours": 26.6,
+      "meanMergeHours": 26.5,
       "medianCommits": 1,
       "ciChecked": 1132,
-      "ciPassed": 945,
-      "ciPassRate": 83.5,
+      "ciPassed": 946,
+      "ciPassRate": 83.6,
       "medianLinesChanged": 71
     },
     "human": {
@@ -757,16 +757,16 @@
   },
   "lines": {
     "ai": {
-      "commits": 7132,
-      "additions": 3256454,
-      "deletions": 414063,
+      "commits": 7147,
+      "additions": 3263150,
+      "deletions": 414604,
       "perCommit": 515
     },
     "human": {
-      "commits": 3005,
-      "additions": 6024641,
-      "deletions": 517568,
-      "perCommit": 2177
+      "commits": 3016,
+      "additions": 6037688,
+      "deletions": 517636,
+      "perCommit": 2174
     }
   }
 }
