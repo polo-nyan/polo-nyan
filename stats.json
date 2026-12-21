@@ -12,7 +12,7 @@
   "totalForks": 0,
   "totalWatchers": 0,
   "totalOpenIssues": 122,
-  "totalSizeMB": "1867.8",
+  "totalSizeMB": "1868.6",
   "languages": [
     {
       "name": "C++",
@@ -89,13 +89,13 @@
   "totalCommits": 2535,
   "avgCommitsPerRepo": "84.5",
   "medianCommits": 28,
-  "recentCommits": 45,
+  "recentCommits": 43,
   "avgRepoAge": "0.7",
   "estimatedTotalFiles": 27840,
   "avgFilesPerRepo": 174,
-  "estimatedTotalLines": 19913120,
-  "avgLinesPerRepo": 124457,
-  "avgLinesPerFile": 714,
+  "estimatedTotalLines": 19955680,
+  "avgLinesPerRepo": 124723,
+  "avgLinesPerFile": 715,
   "archivedRepos": 8,
   "activeRepos": 152,
   "forkedRepos": 3,
@@ -157,7 +157,7 @@
     {
       "name": "Twitch-Channel-Points-Miner-v2.1",
       "url": "https://github.com/polo-nyan/Twitch-Channel-Points-Miner-v2.1",
-      "pushedAt": "2026-12-20",
+      "pushedAt": "2026-12-21",
       "description": "[NEW] A simple script that will watch a stream for you and earn the channel points. A successor of Tkd-Alex's original repo.",
       "language": "Python",
       "fork": true,
@@ -167,7 +167,7 @@
     {
       "name": "catboy-registry",
       "url": "https://github.com/smol-kitten/catboy-registry",
-      "pushedAt": "2026-12-20",
+      "pushedAt": "2026-12-21",
       "description": "Source of truth for the catboy.systems / m-schneider.cc IANA enterprise arc: OID registry, protocol specs (X.509, CMS, SNMP, DHCP, syslog, DNS-SD, media types) and generated constants",
       "language": "Go Template",
       "fork": false,
@@ -175,9 +175,19 @@
       "private": false
     },
     {
+      "name": "netpaw",
+      "url": "https://github.com/smol-kitten/netpaw",
+      "pushedAt": "2026-12-21",
+      "description": "Static-IP profiles for Windows network admins — tray tool with hotkeys, multi-subnet secondaries, reach-any-IP mode, device presets, VLAN detection. MIT.",
+      "language": "C#",
+      "fork": false,
+      "archived": false,
+      "private": false
+    },
+    {
       "name": "polo-nyan",
       "url": "https://github.com/polo-nyan/polo-nyan",
-      "pushedAt": "2026-12-19",
+      "pushedAt": "2026-12-20",
       "description": "Config files for my GitHub profile.",
       "language": "Shell",
       "fork": false,
@@ -190,16 +200,6 @@
       "pushedAt": "2026-12-18",
       "description": "Base images for php8.4 nginx/apache2",
       "language": "HTML",
-      "fork": false,
-      "archived": false,
-      "private": false
-    },
-    {
-      "name": "netpaw",
-      "url": "https://github.com/smol-kitten/netpaw",
-      "pushedAt": "2026-12-18",
-      "description": "Static-IP profiles for Windows network admins — tray tool with hotkeys, multi-subnet secondaries, reach-any-IP mode, device presets, VLAN detection. MIT.",
-      "language": "C#",
       "fork": false,
       "archived": false,
       "private": false
@@ -277,12 +277,12 @@
   ],
   "activity": {
     "window": "past 12 months",
-    "totalContributions": 17379,
-    "currentStreakDays": 13,
+    "totalContributions": 17357,
+    "currentStreakDays": 14,
     "longestStreakDays": 68,
-    "last30d": 1687,
-    "last90d": 8658,
-    "activeDays": 256,
+    "last30d": 1648,
+    "last90d": 8608,
+    "activeDays": 257,
     "busiestDay": {
       "date": "2026-09-23",
       "count": 453
@@ -290,8 +290,8 @@
   },
   "prsAllTime": {
     "opened": 6737,
-    "merged": 6511,
-    "mergeRate": "96.6"
+    "merged": 6512,
+    "mergeRate": "96.7"
   },
   "commitPatterns": {
     "byHour": [
@@ -301,14 +301,14 @@
       37,
       90,
       182,
-      196,
+      197,
       190,
-      284,
-      246,
+      268,
+      245,
       335,
       324,
       213,
-      189,
+      190,
       218,
       240,
       151,
@@ -318,34 +318,34 @@
       171,
       197,
       136,
-      149
+      150
     ],
     "byWeekday": [
-      563,
-      594,
+      552,
+      596,
       617,
-      956,
+      957,
       567,
       430,
-      501
+      495
     ],
     "topHour": 10,
     "topWeekday": "Wed",
-    "sampleSize": 4228
+    "sampleSize": 4214
   },
   "ci": {
     "reposScanned": 30,
     "reposWithWorkflows": 30,
     "workflowsPct": "100",
-    "runsSampled": 450,
-    "successRate": "94.4"
+    "runsSampled": 449,
+    "successRate": "94.0"
   },
   "ai": {
     "enabled": true,
-    "totalAICommits": 2841,
-    "totalCoauthorMentions": 4680,
-    "scannedCommits": 4228,
-    "assistRate": "67.2",
+    "totalAICommits": 2838,
+    "totalCoauthorMentions": 4677,
+    "scannedCommits": 4214,
+    "assistRate": "67.3",
     "topFamily": "Opus",
     "topModel": "Opus 4.8",
     "familyOrder": [
@@ -358,7 +358,7 @@
     "families": [
       {
         "family": "Opus",
-        "count": 1797
+        "count": 1794
       },
       {
         "family": "Claude",
@@ -380,7 +380,7 @@
     "topModels": [
       {
         "model": "Opus 4.8",
-        "count": 1187
+        "count": 1182
       },
       {
         "model": "Claude (unspecified)",
@@ -388,7 +388,7 @@
       },
       {
         "model": "Opus 5.5",
-        "count": 554
+        "count": 556
       },
       {
         "model": "Fable 5.2",
@@ -454,19 +454,19 @@
       },
       {
         "month": "2026-07",
-        "total": 768,
+        "total": 767,
         "families": {
-          "Opus": 737,
+          "Opus": 736,
           "Claude": 2,
           "Fable": 29
         }
       },
       {
         "month": "2026-08",
-        "total": 236,
+        "total": 232,
         "families": {
-          "Claude": 18,
-          "Opus": 218
+          "Opus": 214,
+          "Claude": 18
         }
       },
       {
@@ -490,10 +490,10 @@
       },
       {
         "month": "2026-11",
-        "total": 458,
+        "total": 460,
         "families": {
+          "Opus": 248,
           "Claude": 108,
-          "Opus": 246,
           "Fable": 37,
           "Sonnet": 67
         }
@@ -509,5 +509,5 @@
       }
     ]
   },
-  "updatedAt": "2026-12-20"
+  "updatedAt": "2026-12-21"
 }
