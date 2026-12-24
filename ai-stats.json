@@ -1,18 +1,18 @@
 {
-  "generatedAt": "2026-12-23",
+  "generatedAt": "2026-12-24",
   "window": {
-    "since": "2025-12-23",
-    "until": "2026-12-23",
+    "since": "2025-12-24",
+    "until": "2026-12-24",
     "days": 365
   },
   "reposScanned": 154,
   "reposWithCommits": 153,
   "totals": {
-    "commits": 10866,
+    "commits": 10910,
     "ai": 7577,
-    "share": 69.7,
-    "additions": 9614970,
-    "deletions": 976175
+    "share": 69.5,
+    "additions": 9648071,
+    "deletions": 979739
   },
   "monthly": [
     {
@@ -127,13 +127,13 @@
     },
     {
       "period": "2026-12",
-      "commits": 1623,
+      "commits": 1667,
       "ai": 1017,
-      "additions": 4010372,
-      "deletions": 215696,
+      "additions": 4043473,
+      "deletions": 219260,
       "aiAdditions": 410563,
       "aiDeletions": 104967,
-      "share": 62.7
+      "share": 61
     }
   ],
   "weekly": [
@@ -629,13 +629,13 @@
     },
     {
       "period": "2026-W52",
-      "commits": 762,
+      "commits": 806,
       "ai": 455,
-      "additions": 441137,
-      "deletions": 101400,
+      "additions": 474238,
+      "deletions": 104964,
       "aiAdditions": 166859,
       "aiDeletions": 28677,
-      "share": 59.7
+      "share": 56.5
     }
   ],
   "repos": {
@@ -733,26 +733,26 @@
     ],
     "private": {
       "repos": 144,
-      "commits": 10311,
+      "commits": 10355,
       "ai": 7186,
-      "additions": 9387233,
-      "deletions": 960439,
-      "share": 69.7
+      "additions": 9420334,
+      "deletions": 964003,
+      "share": 69.4
     }
   },
   "prs": {
-    "sampled": 2996,
+    "sampled": 2999,
     "perRepoCap": 40,
-    "truncatedCommitLists": 34,
+    "truncatedCommitLists": 32,
     "ai": {
-      "count": 2273,
+      "count": 2276,
       "medianMergeHours": 0.1,
-      "meanMergeHours": 23.6,
+      "meanMergeHours": 23.4,
       "medianCommits": 1,
-      "ciChecked": 1092,
-      "ciPassed": 906,
-      "ciPassRate": 83,
-      "medianLinesChanged": 79
+      "ciChecked": 1105,
+      "ciPassed": 924,
+      "ciPassRate": 83.6,
+      "medianLinesChanged": 83
     },
     "human": {
       "count": 723,
@@ -773,10 +773,10 @@
       "perCommit": 511
     },
     "human": {
-      "commits": 3289,
-      "additions": 6186572,
-      "deletions": 534382,
-      "perCommit": 2043
+      "commits": 3333,
+      "additions": 6219673,
+      "deletions": 537946,
+      "perCommit": 2027
     }
   }
 }

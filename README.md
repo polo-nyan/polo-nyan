@@ -28,12 +28,12 @@ Hi, I'm Marc (`polo-nyan`), a self-taught hobby developer from Germany. I build 
 
 | Repository | Description | Language | Last push |
 |:--|:--|:--|:--|
-| [catboy-registry](https://github.com/smol-kitten/catboy-registry) | Source of truth for the catboy.systems / m-schneider.cc IANA enterprise arc: OID regist… | Go Template | 2026‑12‑23 |
+| [catboy-registry](https://github.com/smol-kitten/catboy-registry) | Source of truth for the catboy.systems / m-schneider.cc IANA enterprise arc: OID regist… | Go Template | 2026‑12‑24 |
+| [common-ressources](https://github.com/smol-kitten/common-ressources) | Ressources i might or might not need more often | Lua | 2026‑12‑24 |
 | [netpaw](https://github.com/smol-kitten/netpaw) | Static-IP profiles for Windows network admins — tray tool with hotkeys, multi-subnet se… | C# | 2026‑12‑23 |
 | [fleet-actions](https://github.com/workcollection/fleet-actions) | Shared composite actions + reusable workflows for the fleet. Consume by tag (@v1), neve… | Python | 2026‑12‑23 |
 | [MinecraftThroughTime](https://github.com/smol-kitten/MinecraftThroughTime) | Tool to change MC Versions at specific dates from a profile | C# | 2026‑12‑22 |
 | [web-core](https://github.com/smol-kitten/web-core) | Base images for php8.4 nginx/apache2 | HTML | 2026‑12‑18 |
-| [common-ressources](https://github.com/smol-kitten/common-ressources) | Ressources i might or might not need more often | Lua | 2026‑12‑17 |
 
 </details>
 
@@ -41,7 +41,7 @@ Hi, I'm Marc (`polo-nyan`), a self-taught hobby developer from Germany. I build 
 
 | Repositories | Contributions <sub>12 mo</sub> | Active days <sub>12 mo</sub> | PRs merged | CI success |
 |:--:|:--:|:--:|:--:|:--:|
-| **161** <sub>14 public · 147 private</sub> | **18,494** | **259** | **6,820** <sub>of 7,083 · 96.3%</sub> | **90.4%** <sub>of 450 runs</sub> |
+| **161** <sub>14 public · 147 private</sub> | **18,595** | **260** | **6,867** <sub>of 7,138 · 96.2%</sub> | **93.8%** <sub>of 450 runs</sub> |
 
 **Languages** <sub>by bytes across all repos, incl. private</sub>
 
@@ -57,16 +57,16 @@ Hi, I'm Marc (`polo-nyan`), a self-taught hobby developer from Germany. I build 
 
 | Language | Share | Repos |
 |:--|--:|--:|
-| C++ | 29.9% | 4 |
+| C++ | 29.6% | 4 |
 | Python | 14.1% | 70 |
-| PHP | 13.4% | 41 |
-| C# | 9.9% | 39 |
-| HTML | 8.6% | 56 |
+| PHP | 13.3% | 41 |
+| C# | 9.8% | 39 |
+| HTML | 8.5% | 56 |
 | TypeScript | 6.0% | 17 |
-| JavaScript | 4.6% | 58 |
+| JavaScript | 4.7% | 58 |
 | Go | 2.4% | 6 |
 | Java | 2.4% | 2 |
-| Shell | 1.8% | 90 |
+| Lua | 2.1% | 8 |
 
 </details>
 
@@ -75,15 +75,15 @@ Hi, I'm Marc (`polo-nyan`), a self-taught hobby developer from Germany. I build 
 
 | Contributions <sub>past 12 months, incl. private</sub> | |
 |:--|--:|
-| Last 30 / 90 days | **2,768** / **9,134** |
-| Current streak | **16 days** |
+| Last 30 / 90 days | **2,867** / **9,139** |
+| Current streak | **17 days** |
 | Longest streak | **68 days** |
 | Busiest day | **870** <sub>2026-12-22</sub> |
 
-**Commit clock** <sub>UTC, 4589 sampled commits · busiest: Wed around 11:00</sub>
+**Commit clock** <sub>UTC, 4520 sampled commits · busiest: Wed around 10:00</sub>
 
 ```
-00h ▄▄▃▂▃▅▅▅▇▆██▆▅▆▆▄▄▄▅▅▅▄▄ 23h
+00h ▄▃▂▂▃▅▅▅▇▆██▅▅▆▆▄▄▃▄▅▅▄▄ 23h
 ```
 
 **Repositories created per year**
@@ -100,7 +100,7 @@ Hi, I'm Marc (`polo-nyan`), a self-taught hobby developer from Germany. I build 
 
 </details>
 
-<sub>AI pair-programming: **64.5%** of recent commits carry an AI co-author trailer. Full analysis in [AI-STATS.md](AI-STATS.md).</sub>
+<sub>AI pair-programming: **64.7%** of recent commits carry an AI co-author trailer. Full analysis in [AI-STATS.md](AI-STATS.md).</sub>
 
 ## 🧰 Toolbox
 
@@ -124,4 +124,4 @@ Hi, I'm Marc (`polo-nyan`), a self-taught hobby developer from Germany. I build 
 
 <sub>Rebuilt every morning by a self-hosted runner, usually before I have had coffee. Private project names are never shown here, only counts. If the stats look stale the pipeline is down and development continues on a private Gitea mirror.</sub>
 
-<sub>Last updated 2026-12-23.</sub>
+<sub>Last updated 2026-12-24.</sub>
