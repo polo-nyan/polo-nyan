@@ -3,11 +3,11 @@
 <text x="0" y="21.0" fill="#1f2328" dominant-baseline="middle">C++</text>
 <rect x="116" y="10.0" width="175" height="22" rx="6" fill="#eaeef2"/>
 <rect x="116" y="10.0" width="175" height="22" rx="6" fill="#f34b7d"/>
-<text x="358" y="21.0" fill="#57606a" text-anchor="end" dominant-baseline="middle">29.6% · 4 repos</text>
+<text x="358" y="21.0" fill="#57606a" text-anchor="end" dominant-baseline="middle">29.5% · 4 repos</text>
 <text x="0" y="55.0" fill="#1f2328" dominant-baseline="middle">Python</text>
 <rect x="116" y="44.0" width="175" height="22" rx="6" fill="#eaeef2"/>
-<rect x="116" y="44.0" width="83" height="22" rx="6" fill="#3572A5"/>
-<text x="358" y="55.0" fill="#57606a" text-anchor="end" dominant-baseline="middle">14.1% · 70 repos</text>
+<rect x="116" y="44.0" width="84" height="22" rx="6" fill="#3572A5"/>
+<text x="358" y="55.0" fill="#57606a" text-anchor="end" dominant-baseline="middle">14.2% · 70 repos</text>
 <text x="0" y="89.0" fill="#1f2328" dominant-baseline="middle">PHP</text>
 <rect x="116" y="78.0" width="175" height="22" rx="6" fill="#eaeef2"/>
 <rect x="116" y="78.0" width="79" height="22" rx="6" fill="#4F5D95"/>
@@ -22,7 +22,7 @@
 <text x="358" y="157.0" fill="#57606a" text-anchor="end" dominant-baseline="middle">8.5% · 56 repos</text>
 <text x="0" y="191.0" fill="#1f2328" dominant-baseline="middle">TypeScript</text>
 <rect x="116" y="180.0" width="175" height="22" rx="6" fill="#eaeef2"/>
-<rect x="116" y="180.0" width="35" height="22" rx="6" fill="#3178c6"/>
+<rect x="116" y="180.0" width="36" height="22" rx="6" fill="#3178c6"/>
 <text x="358" y="191.0" fill="#57606a" text-anchor="end" dominant-baseline="middle">6.0% · 17 repos</text>
 </g>
 </svg>

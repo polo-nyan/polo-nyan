@@ -10,7 +10,7 @@ How much of my code is written together with an AI assistant, and whether that c
 
 | AI-assisted share | Commits scanned | Repositories | Lines added / removed |
 |:--:|:--:|:--:|:--:|
-| **69.5%** <sub>7,577 of 10,910 commits</sub> | **10,910** <sub>2025-12-24 → 2026-12-24</sub> | **153** <sub>with commits in the window</sub> | **+9,648,071** / **−979,739** |
+| **69.2%** <sub>7,627 of 11,025 commits</sub> | **11,025** <sub>2025-12-25 → 2026-12-25</sub> | **154** <sub>with commits in the window</sub> | **+9,686,080** / **−990,638** |
 
 ## Share of AI-assisted commits over time
 
@@ -39,7 +39,7 @@ Share of my commits per month that carry an AI co-author trailer (bars span 0–
 | 2026-09 | 91.6% | 1422 / 1553 |
 | 2026-10 | 76.3% | 1490 / 1953 |
 | 2026-11 | 89.3% | 1473 / 1649 |
-| 2026-12 | 61% | 1017 / 1667 |
+| 2026-12 | 59.9% | 1067 / 1782 |
 
 </details>
 
@@ -48,7 +48,7 @@ Share of my commits per month that carry an AI co-author trailer (bars span 0–
 
 ```
 AI share   ▆▆▃▅██▆▆▇██▇▇▇▇▆▅▆▆█▇██▅▆▅
-commits    ▃▅▅▆▃▂▃▂▄▅▂▄▆▅▄▅▅▅▄▆▅▃▂▄▅█
+commits    ▃▄▄▅▃▁▃▂▄▄▂▄▅▄▄▅▄▄▃▅▅▂▂▃▅█
 ```
 
 | Week | AI / all | Share |
@@ -78,7 +78,7 @@ commits    ▃▅▅▆▃▂▃▂▄▅▂▄▆▅▄▅▅▅▄▆▅▃▂
 | 2026-W49 | 82 / 88 | 93.2% |
 | 2026-W50 | 181 / 303 | 59.7% |
 | 2026-W51 | 319 / 490 | 65.1% |
-| 2026-W52 | 455 / 806 | 56.5% |
+| 2026-W52 | 505 / 921 | 54.8% |
 
 </details>
 
@@ -90,26 +90,26 @@ Public repositories by name, ordered by commits in the window. Private, forked a
 |:--|:--|--:|--:|
 | [netpaw](https://github.com/smol-kitten/netpaw) <sub>smol-kitten</sub> | `███████████████░░░░░` | 74.6% | 209 / 280 |
 | [common-ressources](https://github.com/smol-kitten/common-ressources) <sub>smol-kitten</sub> | `████████████████░░░░` | 78.5% | 62 / 79 |
-| [web-core](https://github.com/smol-kitten/web-core) <sub>smol-kitten</sub> | `███████░░░░░░░░░░░░░` | 35.1% | 20 / 57 |
+| [web-core](https://github.com/smol-kitten/web-core) <sub>smol-kitten</sub> | `███████░░░░░░░░░░░░░` | 33.9% | 20 / 59 |
 | [pawkit-docgen](https://github.com/smol-kitten/pawkit-docgen) <sub>smol-kitten</sub> | `████████████████████` | 97.7% | 42 / 43 |
 | [MinecraftThroughTime](https://github.com/smol-kitten/MinecraftThroughTime) <sub>smol-kitten</sub> | `████████████░░░░░░░░` | 58.3% | 21 / 36 |
 | [catboy-registry](https://github.com/smol-kitten/catboy-registry) <sub>smol-kitten</sub> | `███████████░░░░░░░░░` | 57.1% | 16 / 28 |
 | [netpaw-site](https://github.com/smol-kitten/netpaw-site) <sub>smol-kitten</sub> | `████████████████████` | 100% | 9 / 9 |
 | [.github](https://github.com/smol-kitten/.github) <sub>smol-kitten</sub> | `█████░░░░░░░░░░░░░░░` | 25% | 1 / 4 |
-| *144 private / other repos* | `██████████████░░░░░░` | 69.4% | 7,186 / 10,355 |
+| *145 private / other repos* | `██████████████░░░░░░` | 69.1% | 7,236 / 10,468 |
 
 ## Pull requests: with and without AI commits
 
-2,999 merged pull requests sampled (up to 40 most recent per repository, bot authors excluded). A PR counts as "with AI" when at least one of its commits is AI-assisted.
+3,008 merged pull requests sampled (up to 40 most recent per repository, bot authors excluded). A PR counts as "with AI" when at least one of its commits is AI-assisted.
 
 | | With AI commits | Without AI commits |
 |:--|--:|--:|
-| Pull requests | **2,276** | **723** |
+| Pull requests | **2,288** | **720** |
 | Median time to merge | **6 min** | **0 min** |
-| Mean time to merge | 23.4 h | 46.9 h |
+| Mean time to merge | 23.4 h | 47.1 h |
 | Median commits per PR | 1 | 1 |
-| Median lines changed per PR | 83 | 17 |
-| CI pass rate of the head commit | 83.6% <sub>n = 1,105</sub> | 46.6% <sub>n = 635</sub> |
+| Median lines changed per PR | 85 | 17 |
+| CI pass rate of the head commit | 83.9% <sub>n = 1,103</sub> | 46.7% <sub>n = 632</sub> |
 
 <sub>CI pass rates describe different kinds of PRs (small manual fixes vs assisted feature work), not an effect of AI use; failures include infrastructure noise.</sub>
 
@@ -119,10 +119,10 @@ Public repositories by name, ordered by commits in the window. Private, forked a
 
 | | AI-assisted commits | Human-only commits |
 |:--|--:|--:|
-| Commits | 7,577 | 3,333 |
-| Lines added | +3,428,398 | +6,219,673 |
-| Lines removed | −441,793 | −537,946 |
-| Lines changed per commit | **511** | **2,027** |
+| Commits | 7,627 | 3,398 |
+| Lines added | +3,436,083 | +6,249,997 |
+| Lines removed | −445,506 | −545,132 |
+| Lines changed per commit | **509** | **2,000** |
 
 <details>
 <summary>Lines changed per month (bar = AI-assisted share of the month's volume, scaled to the busiest month)</summary>
@@ -140,7 +140,7 @@ Public repositories by name, ordered by commits in the window. Private, forked a
 | 2026-09 | `█████░░░░░░░░░░░░░░░` | 1,015,202 | 1,472,650 |
 | 2026-10 | `███░░░░░░░░░░░░░░░░░` | 651,499 | 1,231,808 |
 | 2026-11 | `██░░░░░░░░░░░░░░░░░░` | 425,819 | 695,898 |
-| 2026-12 | `██░░░░░░░░░░░░░░░░░░` | 515,530 | 4,262,733 |
+| 2026-12 | `██░░░░░░░░░░░░░░░░░░` | 526,928 | 4,311,641 |
 
 </details>
 
@@ -155,4 +155,4 @@ Public repositories by name, ordered by commits in the window. Private, forked a
 
 Numbers are rebuilt daily by [`update-stats.yml`](.github/workflows/update-stats.yml); the collector is [`scripts/collect-ai-stats.mjs`](scripts/collect-ai-stats.mjs) and the renderer [`scripts/build-ai-stats.sh`](scripts/build-ai-stats.sh). Back to the [profile](README.md).
 
-<sub>Last updated 2026-12-24.</sub>
+<sub>Last updated 2026-12-25.</sub>
